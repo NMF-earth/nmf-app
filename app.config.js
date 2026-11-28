@@ -11,6 +11,10 @@ module.exports = () => {
       "expo-asset",
       "expo-font",
       "expo-web-browser",
+      "@react-native-community/datetimepicker",
+      "@sentry/react-native",
+      "expo-sharing",
+      "expo-status-bar",
       ["expo-camera",
         {
           "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera",
@@ -19,7 +23,6 @@ module.exports = () => {
         }
       ]
     ],
-    newArchEnabled: true,
     slug: "not-my-fault-earth",
     privacy: "public",
     platforms: ["ios", "android"],
