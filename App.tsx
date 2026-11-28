@@ -17,10 +17,10 @@ import StoreReviewChecker from "components/StoreReviewChecker";
 import { loadGlobalize } from "./i18";
 import AppNavigator from "./app/navigation/Navigator/AppNavigator";
 import store from "./app/redux/store";
-import * as Sentry from '@sentry/react-native';
+import * as Sentry from "@sentry/react-native";
 
 Sentry.init({
-  dsn: 'https://cccb51ebcb7a465a8b8c56621b68c2cb@o326365.ingest.us.sentry.io/1833935',
+  dsn: "https://cccb51ebcb7a465a8b8c56621b68c2cb@o326365.ingest.us.sentry.io/1833935",
 
   // Adds more context data to events (IP address, cookies, user, etc.)
   // For more information, visit: https://docs.sentry.io/platforms/react-native/data-management/data-collected/

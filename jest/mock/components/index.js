@@ -40,7 +40,8 @@ jest.mock("../../../app/components/SelectableListItem", () => "SelectableListIte
 jest.mock("../../../app/components/Accordion", () => {
   const React = require("react");
   const Accordion = (props) => React.createElement("Accordion", props, props.children);
-  Accordion.Item = (props) => React.createElement("AccordionItem", props, React.createElement("Text", {}, props.children));
+  Accordion.Item = (props) =>
+    React.createElement("AccordionItem", props, React.createElement("Text", {}, props.children));
   return Accordion;
 });
 jest.mock("../../../app/components/ClickableTag", () => "ClickableTag");

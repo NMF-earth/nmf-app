@@ -14,10 +14,7 @@ module.exports = [
   ...fixupConfigRules(reactPlugin.configs.flat.recommended),
   reactHooksPlugin.configs.flat.recommended,
   jestPlugin.configs["flat/recommended"],
-  ...fixupConfigRules([
-    importPlugin.flatConfigs.recommended,
-    importPlugin.flatConfigs.typescript,
-  ]),
+  ...fixupConfigRules([importPlugin.flatConfigs.recommended, importPlugin.flatConfigs.typescript]),
   prettierConfig,
   {
     files: ["**/*.{js,jsx,ts,tsx}"],

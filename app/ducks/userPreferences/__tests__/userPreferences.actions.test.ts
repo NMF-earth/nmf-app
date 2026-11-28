@@ -46,5 +46,5 @@ describe("userPreferences actions should", () => {
       payload: false,
     };
     expect(userPreferences.actions.toggleUnits(false)).toEqual(expectedAction);
-  })
+  });
 });
