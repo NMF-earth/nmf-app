@@ -1,28 +1,34 @@
-// import React from "react";
-// import { storiesOf } from "@storybook/react-native";
+import type { Meta, StoryObj } from "@storybook/react-native";
 
-// import TextInput from "..";
+import TextInput from "..";
 
-// const foo = () => {
-//   // do nothing.
-// };
+const meta: Meta<typeof TextInput> = {
+  title: "TextInput",
+  component: TextInput,
+};
 
-// storiesOf("TextInput", module)
-//   .add("TextInput", () => (
-//     <TextInput
-//       isOptional={false}
-//       placeholder={"placeholder"}
-//       title={"title"}
-//       onChangeText={foo}
-//       value={"value"}
-//     />
-//   ))
-//   .add("TextInput optional", () => (
-//     <TextInput
-//       isOptional={true}
-//       placeholder={"placeholder"}
-//       title={"title"}
-//       onChangeText={foo}
-//       value={"value"}
-//     />
-//   ));
+export default meta;
+
+type Story = StoryObj<typeof TextInput>;
+
+export const Default: Story = {
+  name: "TextInput",
+  args: {
+    isOptional: false,
+    placeholder: "placeholder",
+    title: "title",
+    onChangeText: () => {},
+    value: "value",
+  },
+};
+
+export const Optional: Story = {
+  name: "TextInput optional",
+  args: {
+    isOptional: true,
+    placeholder: "placeholder",
+    title: "title",
+    onChangeText: () => {},
+    value: "value",
+  },
+};

@@ -1,15 +1,21 @@
-// import React from "react";
-// import { storiesOf } from "@storybook/react-native";
-// import { boolean, text } from "@storybook/addon-knobs";
+import type { Meta, StoryObj } from "@storybook/react-native";
 
-// import ClickableTag from "..";
+import ClickableTag from "..";
 
-// storiesOf("ClickableTag", module).add("Clickable tag", () => {
-//   <ClickableTag
-//     text={text("Text", "Monday")}
-//     isSelected={boolean("Is selected", false)}
-//     onPress={() => {
-//       // do nothing.
-//     }}
-//   />;
-// });
+const meta: Meta<typeof ClickableTag> = {
+  title: "ClickableTag",
+  component: ClickableTag,
+};
+
+export default meta;
+
+type Story = StoryObj<typeof ClickableTag>;
+
+export const ClickableTagStory: Story = {
+  name: "Clickable tag",
+  args: {
+    text: "Monday",
+    isSelected: false,
+    onPress: () => {},
+  },
+};

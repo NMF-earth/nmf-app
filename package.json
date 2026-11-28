@@ -91,7 +91,9 @@
     "@babel/core": "^7.29.7",
     "@eslint/compat": "^2.1.1",
     "@eslint/js": "^10.0.1",
+    "@gorhom/bottom-sheet": "^5.2.14",
     "@react-native/jest-preset": "^0.88.1",
+    "@storybook/react-native": "^10.7.3",
     "@testing-library/react-native": "14.0.0-alpha.1",
     "@types/jest": "30.0.0",
     "@types/node": "18.11.7",
@@ -123,6 +125,7 @@
     "mockdate": "3.0.5",
     "prettier": "^3.10.1",
     "prompt-sync": "4.2.0",
+    "storybook": "^10.6.9",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.74.0",
     "universal-test-renderer": "0.6.0"

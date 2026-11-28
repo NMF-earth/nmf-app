@@ -1,6 +1,16 @@
-// import React from "react";
-// import { storiesOf } from "@storybook/react-native";
+import type { Meta, StoryObj } from "@storybook/react-native";
 
-// import SocialMedia from "..";
+import SocialMedia from "..";
 
-// storiesOf("SocialMedia", module).add("basic list", () => <SocialMedia />);
+const meta: Meta<typeof SocialMedia> = {
+  title: "SocialMedia",
+  component: SocialMedia,
+};
+
+export default meta;
+
+type Story = StoryObj<typeof SocialMedia>;
+
+export const BasicList: Story = {
+  name: "basic list",
+};

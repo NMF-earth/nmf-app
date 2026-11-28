@@ -1,38 +1,40 @@
-// import React from "react";
-// import { View, ViewStyle } from "react-native";
-// import { storiesOf } from "@storybook/react-native";
-// import { select, text } from "@storybook/addon-knobs";
+import React from "react";
+import { View, ViewStyle } from "react-native";
+import type { Meta, StoryObj } from "@storybook/react-native";
 
-// import Tag from "..";
+import Tag from "..";
 
-// const props = {
-//   text: "Transport",
-//   onPress: () => alert("onPress"),
-// };
+const container: ViewStyle = { flexDirection: "row", margin: 20 };
 
-// const iconOptions = {
-//   airplane: "airplane",
-//   restaurant: "restaurant",
-//   build: "build",
-//   circle: "play-circle",
-//   flash: "flash",
-// };
-// const container: ViewStyle = { flexDirection: "row", margin: 20 };
+const meta: Meta<typeof Tag> = {
+  title: "Tag",
+  component: Tag,
+  decorators: [
+    (Story) => (
+      <View style={container}>
+        <Story />
+      </View>
+    ),
+  ],
+};
 
-// storiesOf("Tag", module)
-//   .add("no icon", () => (
-//     <View style={container}>
-//       <Tag {...props} text={text("Title", "transport")} />
-//     </View>
-//   ))
-//   .add("with Icons", () => {
-//     return (
-//       <View style={container}>
-//         <Tag
-//           {...props}
-//           text={text("Title", "transport")}
-//           icon={select("Type of Icon", iconOptions, "airplane")}
-//         />
-//       </View>
-//     );
-//   });
+export default meta;
+
+type Story = StoryObj<typeof Tag>;
+
+export const NoIcon: Story = {
+  name: "no icon",
+  args: {
+    text: "transport",
+    onPress: () => {},
+  },
+};
+
+export const WithIcons: Story = {
+  name: "with Icons",
+  args: {
+    text: "transport",
+    icon: "airplane",
+    onPress: () => {},
+  },
+};

@@ -12,6 +12,7 @@ import FaqScreen from "../../../screens/Faq";
 import NotificationsScreen from "../../../screens/Notifications";
 import MyData from "../../../screens/MyData";
 import LanguagesScreen from "../../../screens/Languages/LanguagesScreen";
+import StorybookScreen from "../../../screens/Storybook";
 
 const Stack = createNativeStackNavigator();
 
@@ -57,6 +58,7 @@ const SettingsNavigator = (): React.ReactElement => (
       options={LanguagesScreen.navigationOptions as NativeStackNavigationOptions}
       component={LanguagesScreen}
     />
+    <Stack.Screen name="Storybook" component={StorybookScreen} />
   </Stack.Navigator>
 );
 

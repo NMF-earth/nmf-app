@@ -1,64 +1,41 @@
-// import React from "react";
-// import { storiesOf } from "@storybook/react-native";
-// import { text, boolean, number, select } from "@storybook/addon-knobs";
-// import { FoodType, TransportType } from "carbon-footprint";
+import type { Meta, StoryObj } from "@storybook/react-native";
+import { FoodType, TransportType } from "carbon-footprint";
 
-// import { ui } from "utils";
+import { ui } from "utils";
 
-// import { EmissionListItem } from "..";
+import { EmissionListItem } from "..";
 
-// const foodOptions = {
-//   whiteMeat: "whiteMeat",
-//   coffee: "coffee",
-//   chocolate: "chocolate",
-//   fish: "fish",
-//   redMeat: "redMeat",
-// };
-// const transportOptions = {
-//   boat: "boat",
-//   bus: "bus",
-//   car: "car",
-//   LongHaulFlight: "longHaulFlight",
-//   mediumHaulFlight: "mediumHaulFlight",
-//   motorbike: "motorbike",
-//   shortHaulFlight: "shortHaulFlight",
-//   train: "train",
-// };
+const meta: Meta<typeof EmissionListItem> = {
+  title: "EmissionListItem",
+  component: EmissionListItem,
+};
 
-// storiesOf("EmissionListItem", module)
-//   .add("Emission by food", () => {
-//     const value = select("Type of Food", foodOptions, "coffee");
-//     return (
-//       <EmissionListItem
-//         {...{
-//           id: "123",
-//           emissionModelType: FoodType.redMeat,
-//           isMitigated: boolean("isMitigated", false),
-//           title: text("title", "170 g of red meats"),
-//           co2value: number("co2value", 2.1),
-//           // eslint-disable-next-line @typescript-eslint/ban-ts-comment
-//           // @ts-ignore
-//           iconName: ui.getIconFromModelType(value),
-//           onPress: () => alert(value),
-//         }}
-//       />
-//     );
-//   })
-//   .add("Emission by transport", () => {
-//     const transportValue = select("Type of Transport", transportOptions, "bike");
-//     return (
-//       <EmissionListItem
-//         {...{
-//           id: "123",
-//           emissionModelType: TransportType.boat,
-//           isMitigated: boolean("isMitigated", false),
-//           title: text("title", "Boat"),
-//           co2value: number("co2value", 2.1),
-//           // eslint-disable-next-line @typescript-eslint/ban-ts-comment
-//           // @ts-ignore
-//           iconName: ui.getIconFromModelType(transportValue),
-//           onPress: () => alert(transportValue),
-//         }}
-//       />
-//     );
-//   });
+export default meta;
+
+type Story = StoryObj<typeof EmissionListItem>;
+
+export const EmissionByFood: Story = {
+  name: "Emission by food",
+  args: {
+    id: "123",
+    emissionModelType: FoodType.redMeat,
+    isMitigated: false,
+    title: "170 g of red meats",
+    co2value: 2.1,
+    iconName: ui.getIconFromModelType(FoodType.coffee),
+    onPress: () => {},
+  },
+};
+
+export const EmissionByTransport: Story = {
+  name: "Emission by transport",
+  args: {
+    id: "123",
+    emissionModelType: TransportType.boat,
+    isMitigated: false,
+    title: "Boat",
+    co2value: 2.1,
+    iconName: ui.getIconFromModelType(TransportType.boat),
+    onPress: () => {},
+  },
+};

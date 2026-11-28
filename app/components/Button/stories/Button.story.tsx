@@ -1,42 +1,49 @@
-// import React from "react";
-// import { View, ViewStyle } from "react-native";
-// import { storiesOf } from "@storybook/react-native";
-// import { text, boolean } from "@storybook/addon-knobs";
+import React from "react";
+import { View, ViewStyle } from "react-native";
+import type { Meta, StoryObj } from "@storybook/react-native";
 
-// import Button from "..";
+import Button from "..";
 
-// const DEFAULT_TEXT = "Fake button";
-// const onPressFake = () => {
-//   // do nothing.
-// };
+const container: ViewStyle = { flexDirection: "row", margin: 20 };
 
-// const container: ViewStyle = { flexDirection: "row", margin: 20 };
+const meta: Meta<typeof Button.Primary> = {
+  title: "Button",
+  component: Button.Primary,
+  decorators: [
+    (Story) => (
+      <View style={container}>
+        <Story />
+      </View>
+    ),
+  ],
+};
 
-// storiesOf("Button", module)
-//   .add("Primary", () => (
-//     <View style={container}>
-//       <Button.Primary
-//         fullWidth={boolean("FullWidth", false)}
-//         onPress={onPressFake}
-//         text={text("Title", DEFAULT_TEXT)}
-//       />
-//     </View>
-//   ))
-//   .add("Secondary", () => (
-//     <View style={container}>
-//       <Button.Secondary
-//         fullWidth={boolean("FullWidth", false)}
-//         onPress={onPressFake}
-//         text={text("Title", DEFAULT_TEXT)}
-//       />
-//     </View>
-//   ))
-//   .add("Danger", () => (
-//     <View style={container}>
-//       <Button.Danger
-//         fullWidth={boolean("FullWidth", false)}
-//         onPress={onPressFake}
-//         text={text("Title", DEFAULT_TEXT)}
-//       />
-//     </View>
-//   ));
+export default meta;
+
+type Story = StoryObj<typeof Button.Primary>;
+
+export const Primary: Story = {
+  args: {
+    text: "Fake button",
+    fullWidth: false,
+    onPress: () => {},
+  },
+};
+
+export const Secondary: Story = {
+  render: (args) => <Button.Secondary {...args} />,
+  args: {
+    text: "Fake button",
+    fullWidth: false,
+    onPress: () => {},
+  },
+};
+
+export const Danger: Story = {
+  render: (args) => <Button.Danger {...args} />,
+  args: {
+    text: "Fake button",
+    fullWidth: false,
+    onPress: () => {},
+  },
+};
