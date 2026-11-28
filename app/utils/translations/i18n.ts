@@ -1,5 +1,5 @@
 import { getLocales } from "expo-localization";
-import i18n from "i18n-js";
+import { I18n } from "i18n-js";
 
 import {
   en,
@@ -20,8 +20,8 @@ import {
 } from "./resources";
 
 // Configure
-i18n.fallbacks = true;
-i18n.translations = { en, de, fr, sv, ru, pl, pt, da, zh, ms, es, it, ar, cs };
+export const i18n = new I18n({ en, de, fr, sv, ru, pl, pt, da, zh, ms, es, it, ar, cs });
+i18n.enableFallback = true;
 
 // Test locales quickly by overriding this value
 i18n.locale = getLocales()[0].languageTag;
