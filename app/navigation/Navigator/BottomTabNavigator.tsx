@@ -1,5 +1,8 @@
 import React from "react";
-import { createNativeBottomTabNavigator, type NativeBottomTabNavigationOptions } from "@react-navigation/bottom-tabs/unstable";
+import {
+  createNativeBottomTabNavigator,
+  type NativeBottomTabNavigationOptions,
+} from "@react-navigation/bottom-tabs/unstable";
 
 import { t } from "utils";
 import { Colors } from "style";
@@ -64,9 +67,7 @@ const BottomTabNavigator = (): React.ReactElement => {
         options={AddEmissionOptions}
         component={AddEmissionNavigator}
       />
-      {__DEV__ && (
-        <BottomTab.Screen name="Act" options={ActOptions} component={ActNavigator} />
-      )}
+      {__DEV__ && <BottomTab.Screen name="Act" options={ActOptions} component={ActNavigator} />}
       <BottomTab.Screen
         name="SettingsNavigator"
         options={SettingsOptions}
@@ -77,4 +78,3 @@ const BottomTabNavigator = (): React.ReactElement => {
 };
 
 export default BottomTabNavigator;
-

@@ -1,4 +1,3 @@
-
 import { NativeStackNavigationOptions } from "@react-navigation/native-stack";
 
 import { t, platform } from "utils";

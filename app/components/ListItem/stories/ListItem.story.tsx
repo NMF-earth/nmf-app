@@ -1,14 +1,20 @@
-// import React from "react";
-// import { storiesOf } from "@storybook/react-native";
-// import { text } from "@storybook/addon-knobs";
+import type { Meta, StoryObj } from "@storybook/react-native";
 
-// import ListItem from "..";
+import ListItem from "..";
 
-// storiesOf("ListItem", module).add("basic list item", () => (
-//   <ListItem
-//     title={text("Title", "France")}
-//     onPress={() => {
-//       // do nothing.
-//     }}
-//   />
-// ));
+const meta: Meta<typeof ListItem> = {
+  title: "ListItem",
+  component: ListItem,
+};
+
+export default meta;
+
+type Story = StoryObj<typeof ListItem>;
+
+export const BasicListItem: Story = {
+  name: "basic list item",
+  args: {
+    title: "France",
+    onPress: () => {},
+  },
+};

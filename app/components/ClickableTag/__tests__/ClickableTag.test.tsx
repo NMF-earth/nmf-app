@@ -18,7 +18,9 @@ describe("ClickableTag tests", () => {
   });
 
   it("given onPress should be called", () => {
-    const element = render(<ClickableTag {...props} />).toJSON() as { props: { onPress: () => void } };
+    const element = render(<ClickableTag {...props} />).toJSON() as {
+      props: { onPress: () => void };
+    };
     element.props.onPress();
 
     expect(mockOnPress).toHaveBeenCalled();

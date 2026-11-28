@@ -1,4 +1,5 @@
 /* eslint-disable  @typescript-eslint/explicit-module-boundary-types */
+import { createSelector } from "@reduxjs/toolkit";
 import { map, pipe, groupBy, toPairs, slice, sort } from "ramda";
 import moment from "moment";
 
@@ -40,23 +41,15 @@ const dateObjMap = map(([date, data]) => ({
 const filterByMostRecent = (array: [EmissionListItem]) =>
   sort((a, b) => +new Date(b.creationDate) - +new Date(a.creationDate), array);
 
-const getEmissions = (state) =>
-  pipe(
-    emissions.selectors.getAllEmissions,
-    map(getEmissionListItem),
-    filterByMostRecent,
-    groupByMonth,
-    toPairs,
-    dateObjMap
-  )(state);
+const getEmissions = createSelector(
+  emissions.selectors.getAllEmissions,
+  pipe(map(getEmissionListItem), filterByMostRecent, groupByMonth, toPairs, dateObjMap)
+);
 
-const getRecurringEmisions = (state) =>
-  pipe(
-    recurringEmissions.selectors.getAllRecurringEmissions,
-    map(getEmissionListItem),
-    filterByMostRecent,
-    getLatest
-  )(state);
+const getRecurringEmisions = createSelector(
+  recurringEmissions.selectors.getAllRecurringEmissions,
+  pipe(map(getEmissionListItem), filterByMostRecent, getLatest)
+);
 
 export default {
   getEmissions,

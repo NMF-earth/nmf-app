@@ -1,14 +1,14 @@
 {
-	"ABOUT_SCREEN_TITLE": "Tentang",
-	"ABOUT_SCREEN_INTRO": "Kami adalah tim kecil yang peduli dengan dampak manusia di planet ini. Kami bukan startup yang didorong oleh pertumbuhan atau keuntungan untuk membayar dividen kepada investor. Kami transparan dan Anda dapat melihat angka kami di Indie Hacker. Anda dapat bergabung dengan tim kami jika Anda ingin membantu proyek ini. Atau hanya berbicara di sekitar Anda tentang proyek kami, beri kami 5 bintang di toko dan kirimkan umpan balik Anda pada aplikasi akan banyak membantu kami. Terima kasih ️",
-	"ABOUT_SCREEN_CARE_HEADER": "Kami peduli padamu",
-	"ABOUT_SCREEN_PRIVACY": "Privasi berdasarkan desain",
-	"ABOUT_SCREEN_ETHIC": "Etika dengan desain",
-	"ABOUT_SCREEN_OPEN_SOURCE": "100% sumber terbuka",
-	"ABOUT_SCREEN_PRIVACY_BODY": "Semua data yang disediakan di aplikasi tidak akan pernah dijual atau dibagikan ke perusahaan mana pun dan kami tidak melacak apa yang Anda lakukan di aplikasi ",
-	"ABOUT_SCREEN_ETHIC_BODY": "Kami tidak mengeksploitasi kerentanan psikologis seperti umpan tanpa dasar atau putar otomatis untuk mencegah pengguna keluar ",
-	"ABOUT_SCREEN_OPEN_SOURCE_BODY": "Semua orang akan dapat menambahkan konten ke aplikasi, memverifikasi model emisi, dan memperbaiki informasi yang salah",
-	"ABOUT_SCREEN_LIBRARIES_AND_CONTRIBUTORS": "Perpustakaan & kontributor",
-	"ABOUT_SCREEN_CAN_BE_FOUND": "Dapat ditemukan di ",
-	"ABOUT_SCREEN_GITHUB": "Github"
+  "ABOUT_SCREEN_TITLE": "Tentang",
+  "ABOUT_SCREEN_INTRO": "Kami adalah tim kecil yang peduli dengan dampak manusia di planet ini. Kami bukan startup yang didorong oleh pertumbuhan atau keuntungan untuk membayar dividen kepada investor. Kami transparan dan Anda dapat melihat angka kami di Indie Hacker. Anda dapat bergabung dengan tim kami jika Anda ingin membantu proyek ini. Atau hanya berbicara di sekitar Anda tentang proyek kami, beri kami 5 bintang di toko dan kirimkan umpan balik Anda pada aplikasi akan banyak membantu kami. Terima kasih ️",
+  "ABOUT_SCREEN_CARE_HEADER": "Kami peduli padamu",
+  "ABOUT_SCREEN_PRIVACY": "Privasi berdasarkan desain",
+  "ABOUT_SCREEN_ETHIC": "Etika dengan desain",
+  "ABOUT_SCREEN_OPEN_SOURCE": "100% sumber terbuka",
+  "ABOUT_SCREEN_PRIVACY_BODY": "Semua data yang disediakan di aplikasi tidak akan pernah dijual atau dibagikan ke perusahaan mana pun dan kami tidak melacak apa yang Anda lakukan di aplikasi ",
+  "ABOUT_SCREEN_ETHIC_BODY": "Kami tidak mengeksploitasi kerentanan psikologis seperti umpan tanpa dasar atau putar otomatis untuk mencegah pengguna keluar ",
+  "ABOUT_SCREEN_OPEN_SOURCE_BODY": "Semua orang akan dapat menambahkan konten ke aplikasi, memverifikasi model emisi, dan memperbaiki informasi yang salah",
+  "ABOUT_SCREEN_LIBRARIES_AND_CONTRIBUTORS": "Perpustakaan & kontributor",
+  "ABOUT_SCREEN_CAN_BE_FOUND": "Dapat ditemukan di ",
+  "ABOUT_SCREEN_GITHUB": "Github"
 }

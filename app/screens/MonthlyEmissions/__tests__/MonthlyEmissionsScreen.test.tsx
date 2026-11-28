@@ -76,10 +76,10 @@ describe("<MonthlyEmissions />", () => {
           "alternate",
           "child",
           "sibling",
-          "stateNode"
+          "stateNode",
         ];
 
-        blockedKeys.forEach(key => delete newNode[key]);
+        blockedKeys.forEach((key) => delete newNode[key]);
 
         // Recursively clean all remaining properties
         Object.keys(newNode).forEach((key) => {

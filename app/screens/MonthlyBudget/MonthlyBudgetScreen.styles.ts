@@ -38,4 +38,3 @@ export default StyleSheet.create({
     marginTop: 16,
   },
 });
-

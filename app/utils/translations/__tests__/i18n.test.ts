@@ -1,6 +1,5 @@
-import i18n from "i18n-js";
-
 import { t } from "..";
+import { i18n } from "../i18n";
 
 const en = {
   ACT_SCREEN_TAB_NAME: "some string",

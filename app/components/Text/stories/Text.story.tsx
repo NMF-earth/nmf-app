@@ -1,15 +1,39 @@
-// import React from "react";
-// import { storiesOf } from "@storybook/react-native";
-// import { text } from "@storybook/addon-knobs";
+import React from "react";
+import type { Meta, StoryObj } from "@storybook/react-native";
 
-// import Text from "..";
+import Text from "..";
 
-// const DEFAULT_TEXT = "The lazy dog jump around!";
+const DEFAULT_TEXT = "The lazy dog jump around!";
 
-// storiesOf("Text", module)
-//   .add("H1", () => <Text.H1>{text("Some text", DEFAULT_TEXT)}</Text.H1>)
-//   .add("H2", () => <Text.H2>{text("Some text", DEFAULT_TEXT)}</Text.H2>)
-//   .add("H3", () => <Text.H3>{text("Some text", DEFAULT_TEXT)}</Text.H3>)
-//   .add("Primary", () => <Text.Primary>{text("Some text", DEFAULT_TEXT)}</Text.Primary>)
-//   .add("Secondary", () => <Text.Secondary>{text("Some text", DEFAULT_TEXT)}</Text.Secondary>)
-//   .add("Tertiary", () => <Text.Tertiary>{text("Some text", DEFAULT_TEXT)}</Text.Tertiary>);
+const meta: Meta<typeof Text.Primary> = {
+  title: "Text",
+  component: Text.Primary,
+};
+
+export default meta;
+
+type Story = StoryObj<typeof Text.Primary>;
+
+export const H1: Story = {
+  render: () => <Text.H1>{DEFAULT_TEXT}</Text.H1>,
+};
+
+export const H2: Story = {
+  render: () => <Text.H2>{DEFAULT_TEXT}</Text.H2>,
+};
+
+export const H3: Story = {
+  render: () => <Text.H3>{DEFAULT_TEXT}</Text.H3>,
+};
+
+export const Primary: Story = {
+  render: () => <Text.Primary>{DEFAULT_TEXT}</Text.Primary>,
+};
+
+export const Secondary: Story = {
+  render: () => <Text.Secondary>{DEFAULT_TEXT}</Text.Secondary>,
+};
+
+export const Tertiary: Story = {
+  render: () => <Text.Tertiary>{DEFAULT_TEXT}</Text.Tertiary>,
+};
