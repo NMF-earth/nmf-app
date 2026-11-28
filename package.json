@@ -74,7 +74,7 @@
     "react-native-get-random-values": "^2.1.0",
     "react-native-globalize": "4.5.1",
     "react-native-keyboard-aware-scroll-view": "0.9.5",
-    "react-native-modal-datetime-picker": "14.0.1",
+    "react-native-modal-datetime-picker": "^18.0.0",
     "react-native-pager-view": "9.0.7",
     "react-native-progress": "5.0.1",
     "react-native-reanimated": "4.7.1",
