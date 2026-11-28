@@ -30,13 +30,6 @@ module.exports = () => {
         },
       ],
       "@react-native-community/datetimepicker",
-      [
-        "@sentry/react-native/expo",
-        {
-          organization: process.env.SENTRY_ORG || "nmf",
-          project: process.env.SENTRY_PROJECT || "nmf-earth",
-        },
-      ],
       "expo-sharing",
     ],
     slug: "not-my-fault-earth",
