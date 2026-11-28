@@ -1,6 +1,6 @@
 import React from "react";
 import { useDispatch } from "react-redux";
-import uuid from "uuid";
+import { v4 as uuidv4 } from "uuid";
 import { StackActions, useNavigation } from "@react-navigation/native";
 
 import { Button } from "components";
@@ -38,7 +38,7 @@ const AddEmissionButton: React.FC<Props> = ({
     if (periodTimes) {
       const newRecurringEmission: RecurringEmission = {
         ...emissionPayload,
-        id: uuid(),
+        id: uuidv4(),
         periodType,
         weekDays: periodWeekDays,
         times: periodTimes,
@@ -48,7 +48,7 @@ const AddEmissionButton: React.FC<Props> = ({
     } else {
       const emission: Emission = {
         ...emissionPayload,
-        id: uuid(),
+        id: uuidv4(),
         isMitigated: false,
       };
 

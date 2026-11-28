@@ -177,8 +177,8 @@ const BarCodeScanScreen = ({ language = "" }: LocalizationContextProps) => {
         </Text.H2>
         <CameraView
           style={styles.scanner}
-        // FIXME: Add onBarCodeScanned
-        // onBarCodeScanned={scanned ? undefined : handleBarCodeScanned}
+          // FIXME: Add onBarCodeScanned
+          // onBarCodeScanned={scanned ? undefined : handleBarCodeScanned}
         />
         {__DEV__ ? (
           <Button.Secondary

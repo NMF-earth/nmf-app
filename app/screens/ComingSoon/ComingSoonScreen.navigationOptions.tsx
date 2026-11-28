@@ -7,7 +7,6 @@ import { platform } from "utils";
 import { Colors, Font } from "style";
 import { navigate } from "navigation";
 
-
 const navigationOptions = ({ navigation }): NativeStackNavigationOptions => ({
   headerTitle: () => null,
   headerBackVisible: false,
@@ -16,14 +15,14 @@ const navigationOptions = ({ navigation }): NativeStackNavigationOptions => ({
   headerBlurEffect: platform.isIOS26OrLater() ? undefined : "regular",
   headerRight: platform.isIOS
     ? () => (
-      <TouchableOpacity
-        onPress={() => {
-          navigate(navigation).goBack();
-        }}
-      >
-        <Ionicons name="close" size={32} color={Colors.grey100} />
-      </TouchableOpacity>
-    )
+        <TouchableOpacity
+          onPress={() => {
+            navigate(navigation).goBack();
+          }}
+        >
+          <Ionicons name="close" size={32} color={Colors.grey100} />
+        </TouchableOpacity>
+      )
     : undefined,
   headerTitleStyle: {
     fontFamily: Font.FontWeight.Bold,

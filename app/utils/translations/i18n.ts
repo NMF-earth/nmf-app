@@ -1,7 +1,23 @@
 import { getLocales } from "expo-localization";
 import i18n from "i18n-js";
 
-import { en, de, fr, sv, ru, pl, pt, da, zh, ms, es, it, ar, cs, TranslationKeys } from "./resources";
+import {
+  en,
+  de,
+  fr,
+  sv,
+  ru,
+  pl,
+  pt,
+  da,
+  zh,
+  ms,
+  es,
+  it,
+  ar,
+  cs,
+  TranslationKeys,
+} from "./resources";
 
 // Configure
 i18n.fallbacks = true;

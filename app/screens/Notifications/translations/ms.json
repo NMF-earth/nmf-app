@@ -1,7 +1,7 @@
 {
-	"NOTIFICATIONS_SCREEN_TITLE": "Pemberitahuan",
-	"NOTIFICATIONS_SCREEN_INTRO": "Terima pemberitahuan setiap hari Minggu pukul 9 malam untuk mengingatkan Anda untuk menambahkan emisi mingguan Anda.",
-	"NOTIFICATIONS_SCREEN_ACTIVATED": "Diaktifkan",
-	"NOTIFICATIONS_SCREEN_NOTIFICATION_TITLE": "Emisi Mingguan",
-	"NOTIFICATIONS_SCREEN_NOTIFICATION_BODY": "Ini adalah pengingat yang baik untuk menambahkan emisi Anda untuk minggu ini."
+  "NOTIFICATIONS_SCREEN_TITLE": "Pemberitahuan",
+  "NOTIFICATIONS_SCREEN_INTRO": "Terima pemberitahuan setiap hari Minggu pukul 9 malam untuk mengingatkan Anda untuk menambahkan emisi mingguan Anda.",
+  "NOTIFICATIONS_SCREEN_ACTIVATED": "Diaktifkan",
+  "NOTIFICATIONS_SCREEN_NOTIFICATION_TITLE": "Emisi Mingguan",
+  "NOTIFICATIONS_SCREEN_NOTIFICATION_BODY": "Ini adalah pengingat yang baik untuk menambahkan emisi Anda untuk minggu ini."
 }

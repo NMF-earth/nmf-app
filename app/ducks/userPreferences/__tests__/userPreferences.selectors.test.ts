@@ -41,7 +41,7 @@ describe("userPreferences selector should", () => {
   test("return current timesStarted", () =>
     expect(userPreferences.selectors.getTimesStarted(state)).toEqual(initialState.timesStarted));
 
-  test("return current units", () => 
+  test("return current units", () =>
     expect(userPreferences.selectors.getUseMetricUnits(state)).toEqual(
       initialState.useMetricUnits
     ));

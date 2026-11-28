@@ -1,5 +1,8 @@
 import React from "react";
-import { createNativeStackNavigator, NativeStackNavigationOptions } from "@react-navigation/native-stack";
+import {
+  createNativeStackNavigator,
+  NativeStackNavigationOptions,
+} from "@react-navigation/native-stack";
 
 import ComingSoonScreen from "../../screens/ComingSoon";
 import PeriodicityModalScreen from "../../screens/Periodicity";
