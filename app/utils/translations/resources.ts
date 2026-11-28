@@ -483,7 +483,8 @@ const ar = {
 };
 
 export interface TranslationKeys
-  extends UI.TranslationKeys,
+  extends
+    UI.TranslationKeys,
     Calculation.TranslationKeys,
     MonthlyBudget.TranslationKeys,
     NoEmission.TranslationKeys,

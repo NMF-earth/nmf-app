@@ -20,17 +20,14 @@ const StoreReviewChecker = ({ children }: Props): React.ReactElement => {
   const timesStartedRef = useRef<number>(0);
 
   useEffect(() => {
-    timesStartedRef.current = timesStarted;
-  }, [timesStarted]);
-  const prevTimesStarted = timesStartedRef.current;
-
-  useEffect(() => {
     if (hasAcceptedTermsOfUseVersion) {
       dispatch(userPreferences.actions.incrementTimesStarted());
     }
   }, [dispatch, hasAcceptedTermsOfUseVersion]);
 
   useEffect(() => {
+    const prevTimesStarted = timesStartedRef.current;
+    timesStartedRef.current = timesStarted;
     const checkForReview = async () => {
       if (
         prevTimesStarted === NB_OF_STARTS_BEFORE_ASK_RATING - 1 &&
@@ -41,7 +38,7 @@ const StoreReviewChecker = ({ children }: Props): React.ReactElement => {
       }
     };
     checkForReview();
-  }, [dispatch, prevTimesStarted, timesStarted]);
+  }, [dispatch, timesStarted]);
 
   return children;
 };

@@ -7,7 +7,6 @@ import { platform, t } from "utils";
 import { Colors, Font } from "style";
 import { navigate } from "navigation";
 
-
 const navigationOptions = ({ navigation }): NativeStackNavigationOptions => ({
   title: t("PERIODICITY_MODAL_SCREEN_TITLE"),
   headerBackVisible: false,

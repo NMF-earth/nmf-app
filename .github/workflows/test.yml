@@ -2,14 +2,14 @@ name: Run CI
 
 on:
   push:
-    branches: [ "main" ]
+    branches: ["main"]
     paths-ignore:
-      - '**.md'
-      - '.vscode/*'
+      - "**.md"
+      - ".vscode/*"
   pull_request:
     paths-ignore:
-      - '**.md'
-      - '.vscode/*'
+      - "**.md"
+      - ".vscode/*"
 
 jobs:
   build:
@@ -28,7 +28,7 @@ jobs:
         uses: green-coding-solutions/eco-ci-energy-estimation@v3
         with:
           task: get-measurement
-          label: 'checkout repository'
+          label: "checkout repository"
         continue-on-error: true
 
       - uses: actions/setup-node@v3
@@ -38,14 +38,14 @@ jobs:
         uses: green-coding-solutions/eco-ci-energy-estimation@v3
         with:
           task: get-measurement
-          label: 'setup node'
+          label: "setup node"
         continue-on-error: true
       - run: yarn install
       - name: Measure yarn Install
         uses: green-coding-solutions/eco-ci-energy-estimation@v3
         with:
           task: get-measurement
-          label: 'yarn install'
+          label: "yarn install"
         continue-on-error: true
       - uses: borales/actions-yarn@v3.0.0
         with:
@@ -54,7 +54,7 @@ jobs:
         uses: green-coding-solutions/eco-ci-energy-estimation@v3
         with:
           task: get-measurement
-          label: 'yarn ci'
+          label: "yarn ci"
         continue-on-error: true
       - name: Display results
         uses: green-coding-solutions/eco-ci-energy-estimation@v3

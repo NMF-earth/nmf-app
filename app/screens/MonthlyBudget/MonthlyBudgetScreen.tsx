@@ -98,11 +98,7 @@ const MonthlyBudgetScreen: NavStatelessComponent = () => {
           <Text.Primary bold>
             {t("MONTHLY_BUDGET_SCREEN_CARBON_EMISSIONS_WORLD")}
             <TouchableOpacity onPress={onPressInfoWorldEmission}>
-              <Ionicons
-                name="information-circle"
-                size={26}
-                color={Colors.secondary}
-              />
+              <Ionicons name="information-circle" size={26} color={Colors.secondary} />
             </TouchableOpacity>
           </Text.Primary>
         </View>
@@ -115,11 +111,7 @@ const MonthlyBudgetScreen: NavStatelessComponent = () => {
             {Math.round(getDisplayUnitsValue(167, useMetricUnits))}{" "}
             {getDisplayUnits(167, useMetricUnits) + "CO2eq"}
             <TouchableOpacity onPress={onPressInfoParisAgreement}>
-              <Ionicons
-                name="information-circle"
-                size={26}
-                color={Colors.secondary}
-              />
+              <Ionicons name="information-circle" size={26} color={Colors.secondary} />
             </TouchableOpacity>
           </Text.Secondary>
         </View>
