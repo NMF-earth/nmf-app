@@ -76,9 +76,7 @@ describe("tests for ui.getTranslationEmissionType", () => {
 
 describe("tests for ui.onHTMLBodyLinkPress", () => {
   beforeEach(() => {
-    jest
-      .spyOn(Linking, "openURL")
-      .mockImplementation((url: string) => Promise.resolve(url ? true : true));
+    jest.spyOn(Linking, "openURL").mockImplementation(() => Promise.resolve());
   });
 
   afterEach(() => {

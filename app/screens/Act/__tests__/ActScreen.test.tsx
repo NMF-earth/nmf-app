@@ -23,10 +23,10 @@ const stripReactInternals = (node: unknown): unknown => {
       "alternate",
       "child",
       "sibling",
-      "stateNode" // stateNode often links back to fibers
+      "stateNode", // stateNode often links back to fibers
     ];
 
-    blockedKeys.forEach(key => delete newNode[key]);
+    blockedKeys.forEach((key) => delete newNode[key]);
 
     // Recursively clean all remaining properties
     // We break cycles by removing the linking keys above

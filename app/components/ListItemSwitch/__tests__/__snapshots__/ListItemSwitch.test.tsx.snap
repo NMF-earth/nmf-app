@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<ListItemSwitch /> ListItem renders correctly with both topLine and bottomLine 1`] = `
 <View

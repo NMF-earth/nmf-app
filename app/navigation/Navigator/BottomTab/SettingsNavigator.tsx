@@ -1,5 +1,8 @@
 import React from "react";
-import { createNativeStackNavigator, NativeStackNavigationOptions } from "@react-navigation/native-stack";
+import {
+  createNativeStackNavigator,
+  NativeStackNavigationOptions,
+} from "@react-navigation/native-stack";
 
 import SettingsScreen from "../../../screens/Settings";
 import AboutScreen from "../../../screens/About";
@@ -19,7 +22,11 @@ const SettingsNavigator = (): React.ReactElement => (
       options={SettingsScreen.navigationOptions as NativeStackNavigationOptions}
       component={SettingsScreen}
     />
-    <Stack.Screen name="About" options={AboutScreen.navigationOptions as NativeStackNavigationOptions} component={AboutScreen} />
+    <Stack.Screen
+      name="About"
+      options={AboutScreen.navigationOptions as NativeStackNavigationOptions}
+      component={AboutScreen}
+    />
     <Stack.Screen
       name="SupportUs"
       options={SupportUsScreen.navigationOptions as NativeStackNavigationOptions}
@@ -30,13 +37,21 @@ const SettingsNavigator = (): React.ReactElement => (
       options={MyLocationScreen.navigationOptions as NativeStackNavigationOptions}
       component={MyLocationScreen}
     />
-    <Stack.Screen name="Faq" options={FaqScreen.navigationOptions as NativeStackNavigationOptions} component={FaqScreen} />
+    <Stack.Screen
+      name="Faq"
+      options={FaqScreen.navigationOptions as NativeStackNavigationOptions}
+      component={FaqScreen}
+    />
     <Stack.Screen
       name="Notifications"
       options={NotificationsScreen.navigationOptions as NativeStackNavigationOptions}
       component={NotificationsScreen}
     />
-    <Stack.Screen name="MyData" options={MyData.navigationOptions as NativeStackNavigationOptions} component={MyData} />
+    <Stack.Screen
+      name="MyData"
+      options={MyData.navigationOptions as NativeStackNavigationOptions}
+      component={MyData}
+    />
     <Stack.Screen
       name="Languages"
       options={LanguagesScreen.navigationOptions as NativeStackNavigationOptions}

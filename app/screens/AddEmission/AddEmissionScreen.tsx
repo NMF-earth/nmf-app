@@ -80,7 +80,9 @@ const AddEmissionScreen = ({ locale = "", language = "" }: LocalizationContextPr
   );
   const [durationSeconds, setDurationSeconds] = useState<number>(DEFAULT_SLIDER_VALUE_STREAMING);
   const [co2eqKilograms, setCo2eqKilograms] = useState<number>(DEFAULT_SLIDER_VALUE_CUSTOM);
-  const [productScannedQuantity, setProductScannedQuantity] = useState<number>(DEFAULT_SLIDER_VALUE_SCANNED);
+  const [productScannedQuantity, setProductScannedQuantity] = useState<number>(
+    DEFAULT_SLIDER_VALUE_SCANNED
+  );
   const [distance, setDistance] = useState<number>(DEFAULT_SLIDER_VALUE_TRANSPORT);
   const [foodQuantity, setFoodQuantity] = useState<number>(DEFAULT_SLIDER_VALUE_FOOD);
   const [purchaseQuantity, setPurchaseQuantity] = useState<number>(DEFAULT_SLIDER_VALUE_PURCHASE);
