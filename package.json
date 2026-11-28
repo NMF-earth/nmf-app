@@ -21,6 +21,9 @@
       "<rootDir>/jest/setup.js"
     ],
     "preset": "jest-expo",
+    "transformIgnorePatterns": [
+      "node_modules/(?!((jest-)?react-native|@react-native(-community)?)|expo(nent)?|@expo(nent)?/.*|@expo-google-fonts/.*|react-navigation|@react-navigation/.*|@unimodules/.*|unimodules|sentry-expo|native-base|react-native-svg|uuid)"
+    ],
     "collectCoverageFrom": [
       "app/**/*.(js|jsx|ts|tsx)"
     ],
@@ -82,7 +85,7 @@
     "redux": "4.2.0",
     "redux-persist": "6.0.0",
     "redux-thunk": "2.4.1",
-    "uuid": "3.4.0"
+    "uuid": "^14.0.3"
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
@@ -97,7 +100,7 @@
     "@types/react": "~19.3.0",
     "@types/react-dom": "~19.3.0",
     "@types/react-native-vector-icons": "6.4.6",
-    "@types/uuid": "3.4.6",
+    "@types/uuid": "^11.0.0",
     "@types/webpack-env": "1.18.0",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
