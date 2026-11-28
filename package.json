@@ -13,7 +13,8 @@
     "lint": "eslint ./app",
     "lint:fix": "eslint ./app --fix",
     "typescript": "tsc --noEmit",
-    "ci": "yarn lint && yarn typescript && yarn test --coverage"
+    "ci": "yarn lint && yarn typescript && yarn test --coverage",
+    "prepare": "husky"
   },
   "jest": {
     "setupFiles": [
@@ -113,7 +114,7 @@
     "front-matter": "3.1.0",
     "glob": "7.1.6",
     "globals": "^17.14.0",
-    "husky": "4.2.5",
+    "husky": "^9.1.7",
     "jest": "~30.5.2",
     "jest-expo": "~58.0.16",
     "markdown-it": "10.0.0",
@@ -123,11 +124,6 @@
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.74.0",
     "universal-test-renderer": "0.6.0"
-  },
-  "husky": {
-    "hooks": {
-      "pre-commit": "yarn ci"
-    }
   },
   "name": "nmf-app",
   "version": "1.0.0"
