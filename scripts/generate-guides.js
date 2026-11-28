@@ -6,7 +6,7 @@ const fm = require("front-matter");
 const MarkdownIt = require("markdown-it");
 const md = new MarkdownIt();
 const data = [];
-const pwd = process.env.PWD
+const pwd = process.env.PWD;
 const guidesPath = `${pwd}/assets/guides/markdown/*.md`;
 
 /*
@@ -33,13 +33,9 @@ glob(guidesPath, {}, function (err, files) {
         body: md.render(parsed.body),
         key: "./".concat(file.split("markdown").pop()),
       });
-      fs.writeFile(
-        `${pwd}/assets/guides/guides.json`,
-        JSON.stringify(data),
-        () => {
-          console.log("Wrote guides.json");
-        }
-      );
+      fs.writeFile(`${pwd}/assets/guides/guides.json`, JSON.stringify(data), () => {
+        console.log("Wrote guides.json");
+      });
     });
   });
 
@@ -50,17 +46,9 @@ glob(guidesPath, {}, function (err, files) {
   const imagePath =
     "{\n" +
     imageFiles
-      .map(
-        (x) =>
-          `"${
-            x.split(".png")[0]
-          }": require("../../../assets/images/guide/${x}"),`
-      )
+      .map((x) => `"${x.split(".png")[0]}": require("../../../assets/images/guide/${x}"),`)
       .join("\n") +
     "}";
   const res = "export default " + imagePath;
-  fs.writeFileSync(
-    `${pwd}/app/screens/ActDetail/imagePath.ts`,
-    res
-  );
+  fs.writeFileSync(`${pwd}/app/screens/ActDetail/imagePath.ts`, res);
 });

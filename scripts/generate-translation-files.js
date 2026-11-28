@@ -26,7 +26,7 @@ const paths = [
   "app/components/OpenFoodFacts/translations/",
   "app/components/PermissionsRequest/translations/",
   "app/utils/ui/translations/",
-  "app/utils/calculation/translations/"
+  "app/utils/calculation/translations/",
 ];
 
 const englishFile = "en.json";

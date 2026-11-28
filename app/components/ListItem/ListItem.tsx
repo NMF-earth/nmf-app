@@ -15,7 +15,7 @@ interface Props {
 }
 
 const ListItem: React.FC<Props> = ({ title, onPress, showTopLine, showBottomLine }) => {
-  const containerStyle: StyleProp<ViewStyle> = [styles.container];
+  const containerStyle: StyleProp<ViewStyle>[] = [styles.container];
 
   if (showTopLine) {
     containerStyle.push(styles.topLine);

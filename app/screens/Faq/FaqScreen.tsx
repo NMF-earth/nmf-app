@@ -15,10 +15,7 @@ const FaqScreen: NavStatelessComponent = () => {
   return (
     <ScrollView
       style={styles.container}
-      contentContainerStyle={[
-        styles.contentContainer,
-        { paddingBottom: 24 + bottomPadding },
-      ]}
+      contentContainerStyle={[styles.contentContainer, { paddingBottom: 24 + bottomPadding }]}
       contentInsetAdjustmentBehavior="automatic"
     >
       <Accordion>

@@ -12,12 +12,12 @@ const emissions = createSlice({
       state.push(action.payload);
     },
     deleteEmission(state, action: PayloadAction<string>) {
-      return (state = state.filter((item) => item.id !== action.payload));
+      return state.filter((item) => item.id !== action.payload);
     },
     toggleIsMitigated(state, action: PayloadAction<string>) {
-      return (state = state.map((item) =>
+      return state.map((item) =>
         item.id === action.payload ? { ...item, isMitigated: !item.isMitigated } : item
-      ));
+      );
     },
     deleteAllEmissions() {
       return initialState;

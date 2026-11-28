@@ -37,10 +37,7 @@ const InfoModalScreen: NavStatelessComponent = () => {
   }
 
   return (
-    <ScrollView
-      style={styles.container}
-      contentInsetAdjustmentBehavior="automatic"
-    >
+    <ScrollView style={styles.container} contentInsetAdjustmentBehavior="automatic">
       <RenderHTML
         source={{ html }}
         contentWidth={Layout.screen.width}
