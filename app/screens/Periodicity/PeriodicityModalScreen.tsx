@@ -45,7 +45,7 @@ export const PeriodicityModalScreen: NavStatelessComponent = () => {
           periodWeekDays: periodType === PeriodicityType.weekly ? weekDays : null,
           periodTimes: periodTimes,
         },
-        merge: true
+        merge: true,
       })
     );
   }
@@ -59,7 +59,7 @@ export const PeriodicityModalScreen: NavStatelessComponent = () => {
           periodWeekDays: DEFAULT_VALUES.weekDays,
           periodTimes: DEFAULT_VALUES.periodTimes,
         },
-        merge: true
+        merge: true,
       })
     );
   }

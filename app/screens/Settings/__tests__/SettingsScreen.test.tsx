@@ -10,11 +10,11 @@ beforeAll(() => {
     name: "name",
     slug: "slug",
     ios: {
-      buildNumber: "42"
+      buildNumber: "42",
     },
     android: {
-      versionCode: 42
-    }
+      versionCode: 42,
+    },
   };
 });
 

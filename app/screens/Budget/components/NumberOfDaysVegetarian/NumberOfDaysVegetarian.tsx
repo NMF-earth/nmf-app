@@ -13,7 +13,7 @@ const NumberOfDaysVegetarian: React.FC = () => {
   const daysWithoutEatingMeat = useSelector(selectors.getDaysWithoutEatingMeat);
 
   let days = null;
-  let message = "";
+  let message: string;
 
   if (daysWithoutEatingMeat < 3) {
     message = t("BUDGET_SCREEN_NUMBER_OF_DAYS_VEGETARIAN_RECENT_MEAT");

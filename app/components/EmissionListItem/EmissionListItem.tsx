@@ -12,7 +12,7 @@ import { RecurringEmission, Emission, EmissionType } from "interfaces";
 import Text from "../Text";
 import styles from "./EmissionListItem.styles";
 
-interface AnyEmission extends RecurringEmission, Emission { }
+interface AnyEmission extends RecurringEmission, Emission {}
 
 interface EmissionListItemProps extends Partial<AnyEmission> {
   title: string;

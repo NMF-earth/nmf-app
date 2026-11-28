@@ -16,15 +16,19 @@ const MAX_SLIDER_VALUE = 10;
 
 interface Props {
   productCarbonFootprint: number;
-  defaultValueSlider:number;
+  defaultValueSlider: number;
   setProductScannedQuantity: (arg0: number) => void;
 }
 
-const ProductScanned: React.FC<Props> = ({ setProductScannedQuantity, defaultValueSlider, productCarbonFootprint }) => {
+const ProductScanned: React.FC<Props> = ({
+  setProductScannedQuantity,
+  defaultValueSlider,
+  productCarbonFootprint,
+}) => {
   const [sliderValue, setSliderValue] = useState(defaultValueSlider);
 
-  const emissionAmount = Math.round(sliderValue) * productCarbonFootprint
-  
+  const emissionAmount = Math.round(sliderValue) * productCarbonFootprint;
+
   const onSliderValueChange = (value: number) => {
     setSliderValue(value);
     setProductScannedQuantity(Math.round(value));

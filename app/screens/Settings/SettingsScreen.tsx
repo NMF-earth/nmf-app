@@ -36,9 +36,9 @@ const SettingsScreen: NavStatelessComponent = () => {
       value: useSelector(userPreferences.selectors.getUseMetricUnits),
       get onChange() {
         return () => {
-          dispatch(userPreferences.actions.toggleUnits(!this.value))
-        }
-      }
+          dispatch(userPreferences.actions.toggleUnits(!this.value));
+        };
+      },
     },
     {
       title: t("SETTINGS_SCREEN_IMPORT_SAVE_DELETE_DATA"),
@@ -105,20 +105,24 @@ const SettingsScreen: NavStatelessComponent = () => {
     >
       {rowItems.map((item, index) => {
         if (item.isSwitchItem) {
-          return <ListItemSwitch
-            key={index}
-            showBottomLine={index !== rowItems.length - 1}
-            value={item.value}
-            onChange={item.onChange}
-            title={item.title}
-          />
+          return (
+            <ListItemSwitch
+              key={index}
+              showBottomLine={index !== rowItems.length - 1}
+              value={item.value}
+              onChange={item.onChange}
+              title={item.title}
+            />
+          );
         } else {
-          return <ListItem
-            key={index}
-            showBottomLine={index !== rowItems.length - 1}
-            onPress={() => item.onPress()}
-            title={item.title}
-          />
+          return (
+            <ListItem
+              key={index}
+              showBottomLine={index !== rowItems.length - 1}
+              onPress={() => item.onPress()}
+              title={item.title}
+            />
+          );
         }
       })}
       <TouchableWithoutFeedback onPress={() => setSteps(steps + 1)}>
