@@ -1,21 +1,19 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`ActScreen renders correctly 1`] = `
 <FlatList
   ListFooterComponent={
-    {
-      "$$typeof": Symbol(react.transitional.element),
-      "key": null,
-      "props": {
-        "center": true,
-        "children": "More coming soon! Stay tuned ✌️",
-        "lightGray": true,
-        "style": {
+    <Tertiary
+      center={true}
+      lightGray={true}
+      style={
+        {
           "paddingTop": 10,
-        },
-      },
-      "type": [Function],
-    }
+        }
+      }
+    >
+      More coming soon! Stay tuned ✌️
+    </Tertiary>
   }
   contentInsetAdjustmentBehavior="automatic"
   data={[]}
