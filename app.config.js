@@ -13,10 +13,10 @@ module.exports = () => {
       "expo-web-browser",
       "@react-native-community/datetimepicker",
       [
-        "@sentry/react-native",
+        "@sentry/react-native/expo",
         {
-          organization: "nmf",
-          project: "nmf-earth",
+          organization: process.env.SENTRY_ORG || "nmf",
+          project: process.env.SENTRY_PROJECT || "nmf-earth",
         },
       ],
       "expo-sharing",
