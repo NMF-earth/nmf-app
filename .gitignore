@@ -326,7 +326,3 @@ __generated__
 .temp
 /android
 /ios
-.projectmem/events.jsonl
-.projectmem/watch.pid
-.projectmem/watch.log
-.projectmem/structure.json
