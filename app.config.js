@@ -11,19 +11,33 @@ module.exports = () => {
       "expo-asset",
       "expo-font",
       "expo-web-browser",
-      ["expo-camera",
+      "@react-native-community/datetimepicker",
+      [
+        "@sentry/react-native",
         {
-          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera",
-          "microphonePermission": "Allow $(PRODUCT_NAME) to access your microphone",
-          "recordAudioAndroid": true
-        }
+          organization: "nmf",
+          project: "nmf-earth",
+        },
+      ],
+      "expo-sharing",
+      "expo-status-bar",
+      [
+        "expo-camera",
+        {
+          cameraPermission: "Allow $(PRODUCT_NAME) to access your camera",
+          microphonePermission: "Allow $(PRODUCT_NAME) to access your microphone",
+          recordAudioAndroid: true,
+        },
       ],
       "@react-native-community/datetimepicker",
-      ["@sentry/react-native/expo", {
-        "organization": process.env.SENTRY_ORG || "nmf",
-        "project": process.env.SENTRY_PROJECT || "nmf-earth",
-      }],
-      "expo-sharing"
+      [
+        "@sentry/react-native/expo",
+        {
+          organization: process.env.SENTRY_ORG || "nmf",
+          project: process.env.SENTRY_PROJECT || "nmf-earth",
+        },
+      ],
+      "expo-sharing",
     ],
     slug: "not-my-fault-earth",
     privacy: "public",
@@ -53,11 +67,11 @@ module.exports = () => {
 
     extra: {
       eas: {
-        projectId: "9e1873d6-966a-49a3-83bc-10254ac6fb27"
-      }
+        projectId: "9e1873d6-966a-49a3-83bc-10254ac6fb27",
+      },
     },
     experiments: {
-      reactCompiler: true
-    }
+      reactCompiler: true,
+    },
   };
 };

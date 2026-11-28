@@ -211,59 +211,59 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentMonthAllCarbonValue(state)).toEqual(
       moment().month() == 0
         ? Math.round(
-          calculation.getC02ValueFromEmission(emissionFood) +
-          calculation.getC02ValueFromEmission(emissionFoodYear)
-        ) +
-        Math.round(
-          calculation.getC02ValueFromEmission(emissionMeal) +
-          calculation.getC02ValueFromEmission(emissionMealYear)
-        ) +
-        Math.round(
-          calculation.getC02ValueFromEmission(emissionTransport) +
-          calculation.getC02ValueFromEmission(emissionTransportYear)
-        ) +
-        Math.round(
-          calculation.getC02ValueFromEmission(emissionStreaming) +
-          calculation.getC02ValueFromEmission(emissionStreamingYear)
-        ) +
-        Math.round(
-          calculation.getC02ValueFromEmission(emissionPurchase) +
-          calculation.getC02ValueFromEmission(emissionPurchaseYear)
-        ) +
-        Math.round(
-          calculation.getC02ValueFromEmission(emissionFashion) +
-          calculation.getC02ValueFromEmission(emissionFashionYear)
-        ) +
-        Math.round(
-          calculation.getC02ValueFromEmission(emissionElectricity) +
-          calculation.getC02ValueFromEmission(emissionElectricityYear)
-        ) +
-        Math.round(
-          calculation.getC02ValueFromEmission(emissionProductScanned) +
-          calculation.getC02ValueFromEmission(emissionProductScannedYear)
-        ) +
-        Math.round(
-          calculation.getC02ValueFromEmission(emissionCustom) +
-          calculation.getC02ValueFromEmission(emissionCustomYear)
-        )
+            calculation.getC02ValueFromEmission(emissionFood) +
+              calculation.getC02ValueFromEmission(emissionFoodYear)
+          ) +
+            Math.round(
+              calculation.getC02ValueFromEmission(emissionMeal) +
+                calculation.getC02ValueFromEmission(emissionMealYear)
+            ) +
+            Math.round(
+              calculation.getC02ValueFromEmission(emissionTransport) +
+                calculation.getC02ValueFromEmission(emissionTransportYear)
+            ) +
+            Math.round(
+              calculation.getC02ValueFromEmission(emissionStreaming) +
+                calculation.getC02ValueFromEmission(emissionStreamingYear)
+            ) +
+            Math.round(
+              calculation.getC02ValueFromEmission(emissionPurchase) +
+                calculation.getC02ValueFromEmission(emissionPurchaseYear)
+            ) +
+            Math.round(
+              calculation.getC02ValueFromEmission(emissionFashion) +
+                calculation.getC02ValueFromEmission(emissionFashionYear)
+            ) +
+            Math.round(
+              calculation.getC02ValueFromEmission(emissionElectricity) +
+                calculation.getC02ValueFromEmission(emissionElectricityYear)
+            ) +
+            Math.round(
+              calculation.getC02ValueFromEmission(emissionProductScanned) +
+                calculation.getC02ValueFromEmission(emissionProductScannedYear)
+            ) +
+            Math.round(
+              calculation.getC02ValueFromEmission(emissionCustom) +
+                calculation.getC02ValueFromEmission(emissionCustomYear)
+            )
         : Math.round(calculation.getC02ValueFromEmission(emissionFood)) +
-        Math.round(calculation.getC02ValueFromEmission(emissionMeal)) +
-        Math.round(calculation.getC02ValueFromEmission(emissionTransport)) +
-        Math.round(calculation.getC02ValueFromEmission(emissionStreaming)) +
-        Math.round(calculation.getC02ValueFromEmission(emissionPurchase)) +
-        Math.round(calculation.getC02ValueFromEmission(emissionFashion)) +
-        Math.round(calculation.getC02ValueFromEmission(emissionElectricity)) +
-        Math.round(calculation.getC02ValueFromEmission(emissionProductScanned)) +
-        Math.round(calculation.getC02ValueFromEmission(emissionCustom))
+            Math.round(calculation.getC02ValueFromEmission(emissionMeal)) +
+            Math.round(calculation.getC02ValueFromEmission(emissionTransport)) +
+            Math.round(calculation.getC02ValueFromEmission(emissionStreaming)) +
+            Math.round(calculation.getC02ValueFromEmission(emissionPurchase)) +
+            Math.round(calculation.getC02ValueFromEmission(emissionFashion)) +
+            Math.round(calculation.getC02ValueFromEmission(emissionElectricity)) +
+            Math.round(calculation.getC02ValueFromEmission(emissionProductScanned)) +
+            Math.round(calculation.getC02ValueFromEmission(emissionCustom))
     ));
 
   test("`getCurrentMonthFoodCarbonValue` should return CO2 value from today's emission", () =>
     expect(selectors.getCurrentMonthFoodCarbonValue(state)).toEqual(
       moment().month() == 0
         ? Math.round(
-          calculation.getC02ValueFromEmission(emissionFood) +
-          calculation.getC02ValueFromEmission(emissionFoodYear)
-        )
+            calculation.getC02ValueFromEmission(emissionFood) +
+              calculation.getC02ValueFromEmission(emissionFoodYear)
+          )
         : Math.round(calculation.getC02ValueFromEmission(emissionFood))
     ));
 
@@ -271,9 +271,9 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentMonthMealCarbonValue(state)).toEqual(
       moment().month() == 0
         ? Math.round(
-          calculation.getC02ValueFromEmission(emissionMeal) +
-          calculation.getC02ValueFromEmission(emissionMealYear)
-        )
+            calculation.getC02ValueFromEmission(emissionMeal) +
+              calculation.getC02ValueFromEmission(emissionMealYear)
+          )
         : Math.round(calculation.getC02ValueFromEmission(emissionMeal))
     ));
 
@@ -281,9 +281,9 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentMonthTransportCarbonValue(state)).toEqual(
       moment().month() == 0
         ? Math.round(
-          calculation.getC02ValueFromEmission(emissionTransport) +
-          calculation.getC02ValueFromEmission(emissionTransportYear)
-        )
+            calculation.getC02ValueFromEmission(emissionTransport) +
+              calculation.getC02ValueFromEmission(emissionTransportYear)
+          )
         : Math.round(calculation.getC02ValueFromEmission(emissionTransport))
     ));
 
@@ -291,9 +291,9 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentMonthStreamingCarbonValue(state)).toEqual(
       moment().month() == 0
         ? Math.round(
-          calculation.getC02ValueFromEmission(emissionStreaming) +
-          calculation.getC02ValueFromEmission(emissionStreamingYear)
-        )
+            calculation.getC02ValueFromEmission(emissionStreaming) +
+              calculation.getC02ValueFromEmission(emissionStreamingYear)
+          )
         : Math.round(calculation.getC02ValueFromEmission(emissionStreaming))
     ));
 
@@ -301,7 +301,7 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentMonthPurchaseCarbonValue(state)).toEqual(
       moment().month() == 0
         ? calculation.getC02ValueFromEmission(emissionPurchase) +
-        calculation.getC02ValueFromEmission(emissionPurchaseYear)
+            calculation.getC02ValueFromEmission(emissionPurchaseYear)
         : calculation.getC02ValueFromEmission(emissionPurchase)
     ));
 
@@ -309,7 +309,7 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentMonthFashionCarbonValue(state)).toEqual(
       moment().month() == 0
         ? calculation.getC02ValueFromEmission(emissionFashion) +
-        calculation.getC02ValueFromEmission(emissionFashionYear)
+            calculation.getC02ValueFromEmission(emissionFashionYear)
         : calculation.getC02ValueFromEmission(emissionFashion)
     ));
 
@@ -317,9 +317,9 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentMonthElectricityCarbonValue(state)).toEqual(
       moment().month() == 0
         ? Math.round(
-          calculation.getC02ValueFromEmission(emissionElectricity) +
-          calculation.getC02ValueFromEmission(emissionElectricityYear)
-        )
+            calculation.getC02ValueFromEmission(emissionElectricity) +
+              calculation.getC02ValueFromEmission(emissionElectricityYear)
+          )
         : Math.round(calculation.getC02ValueFromEmission(emissionElectricity))
     ));
 
@@ -327,7 +327,7 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentMonthProductScannedCarbonValue(state)).toEqual(
       moment().month() == 0
         ? calculation.getC02ValueFromEmission(emissionProductScanned) +
-        calculation.getC02ValueFromEmission(emissionProductScannedYear)
+            calculation.getC02ValueFromEmission(emissionProductScannedYear)
         : calculation.getC02ValueFromEmission(emissionProductScanned)
     ));
 
@@ -335,7 +335,7 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentMonthCustomCarbonValue(state)).toEqual(
       moment().month() == 0
         ? calculation.getC02ValueFromEmission(emissionCustom) +
-        calculation.getC02ValueFromEmission(emissionCustomYear)
+            calculation.getC02ValueFromEmission(emissionCustomYear)
         : calculation.getC02ValueFromEmission(emissionCustom)
     ));
 
@@ -345,47 +345,47 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentYearAllCarbonValue(state)).toEqual(
       Math.round(
         calculation.getC02ValueFromEmission(emissionFood) +
-        calculation.getC02ValueFromEmission(emissionFoodYear)
+          calculation.getC02ValueFromEmission(emissionFoodYear)
       ) +
-      Math.round(
-        calculation.getC02ValueFromEmission(emissionMeal) +
-        calculation.getC02ValueFromEmission(emissionMealYear)
-      ) +
-      Math.round(
-        calculation.getC02ValueFromEmission(emissionTransport) +
-        calculation.getC02ValueFromEmission(emissionTransportYear)
-      ) +
-      Math.round(
-        calculation.getC02ValueFromEmission(emissionStreaming) +
-        calculation.getC02ValueFromEmission(emissionStreamingYear)
-      ) +
-      Math.round(
-        calculation.getC02ValueFromEmission(emissionPurchase) +
-        calculation.getC02ValueFromEmission(emissionPurchaseYear)
-      ) +
-      Math.round(
-        calculation.getC02ValueFromEmission(emissionFashion) +
-        calculation.getC02ValueFromEmission(emissionFashionYear)
-      ) +
-      Math.round(
-        calculation.getC02ValueFromEmission(emissionElectricity) +
-        calculation.getC02ValueFromEmission(emissionElectricityYear)
-      ) +
-      Math.round(
-        calculation.getC02ValueFromEmission(emissionProductScanned) +
-        calculation.getC02ValueFromEmission(emissionProductScannedYear)
-      ) +
-      Math.round(
-        calculation.getC02ValueFromEmission(emissionCustom) +
-        calculation.getC02ValueFromEmission(emissionCustomYear)
-      )
+        Math.round(
+          calculation.getC02ValueFromEmission(emissionMeal) +
+            calculation.getC02ValueFromEmission(emissionMealYear)
+        ) +
+        Math.round(
+          calculation.getC02ValueFromEmission(emissionTransport) +
+            calculation.getC02ValueFromEmission(emissionTransportYear)
+        ) +
+        Math.round(
+          calculation.getC02ValueFromEmission(emissionStreaming) +
+            calculation.getC02ValueFromEmission(emissionStreamingYear)
+        ) +
+        Math.round(
+          calculation.getC02ValueFromEmission(emissionPurchase) +
+            calculation.getC02ValueFromEmission(emissionPurchaseYear)
+        ) +
+        Math.round(
+          calculation.getC02ValueFromEmission(emissionFashion) +
+            calculation.getC02ValueFromEmission(emissionFashionYear)
+        ) +
+        Math.round(
+          calculation.getC02ValueFromEmission(emissionElectricity) +
+            calculation.getC02ValueFromEmission(emissionElectricityYear)
+        ) +
+        Math.round(
+          calculation.getC02ValueFromEmission(emissionProductScanned) +
+            calculation.getC02ValueFromEmission(emissionProductScannedYear)
+        ) +
+        Math.round(
+          calculation.getC02ValueFromEmission(emissionCustom) +
+            calculation.getC02ValueFromEmission(emissionCustomYear)
+        )
     ));
 
   test("`getCurrentYearFoodCarbonValue` should return CO2 value from today's emission", () =>
     expect(selectors.getCurrentYearFoodCarbonValue(state)).toEqual(
       Math.round(
         calculation.getC02ValueFromEmission(emissionFood) +
-        calculation.getC02ValueFromEmission(emissionFoodYear)
+          calculation.getC02ValueFromEmission(emissionFoodYear)
       )
     ));
 
@@ -393,7 +393,7 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentYearMealCarbonValue(state)).toEqual(
       Math.round(
         calculation.getC02ValueFromEmission(emissionMeal) +
-        calculation.getC02ValueFromEmission(emissionMealYear)
+          calculation.getC02ValueFromEmission(emissionMealYear)
       )
     ));
 
@@ -401,7 +401,7 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentYearTransportCarbonValue(state)).toEqual(
       Math.round(
         calculation.getC02ValueFromEmission(emissionTransport) +
-        calculation.getC02ValueFromEmission(emissionTransportYear)
+          calculation.getC02ValueFromEmission(emissionTransportYear)
       )
     ));
 
@@ -409,7 +409,7 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentYearStreamingCarbonValue(state)).toEqual(
       Math.round(
         calculation.getC02ValueFromEmission(emissionStreaming) +
-        calculation.getC02ValueFromEmission(emissionStreamingYear)
+          calculation.getC02ValueFromEmission(emissionStreamingYear)
       )
     ));
 
@@ -417,7 +417,7 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentYearPurchaseCarbonValue(state)).toEqual(
       Math.round(
         calculation.getC02ValueFromEmission(emissionPurchase) +
-        calculation.getC02ValueFromEmission(emissionPurchaseYear)
+          calculation.getC02ValueFromEmission(emissionPurchaseYear)
       )
     ));
 
@@ -425,7 +425,7 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentYearFashionCarbonValue(state)).toEqual(
       Math.round(
         calculation.getC02ValueFromEmission(emissionFashion) +
-        calculation.getC02ValueFromEmission(emissionFashionYear)
+          calculation.getC02ValueFromEmission(emissionFashionYear)
       )
     ));
 
@@ -433,7 +433,7 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentYearElectricityCarbonValue(state)).toEqual(
       Math.round(
         calculation.getC02ValueFromEmission(emissionElectricity) +
-        calculation.getC02ValueFromEmission(emissionElectricityYear)
+          calculation.getC02ValueFromEmission(emissionElectricityYear)
       )
     ));
 
@@ -441,14 +441,14 @@ describe("if there are emissions", () => {
     expect(selectors.getCurrentYearProductScannedCarbonValue(state)).toEqual(
       Math.round(
         calculation.getC02ValueFromEmission(emissionProductScanned) +
-        calculation.getC02ValueFromEmission(emissionProductScannedYear)
+          calculation.getC02ValueFromEmission(emissionProductScannedYear)
       )
     ));
 
   test("`getCurrentYearCustomCarbonValue` should return CO2 value from today's emission", () =>
     expect(selectors.getCurrentYearCustomCarbonValue(state)).toEqual(
       calculation.getC02ValueFromEmission(emissionCustom) +
-      calculation.getC02ValueFromEmission(emissionCustomYear)
+        calculation.getC02ValueFromEmission(emissionCustomYear)
     ));
 });
 

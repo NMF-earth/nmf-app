@@ -12,7 +12,7 @@ const recurringEmissions = createSlice({
       state.push(action.payload);
     },
     deleteRecurringEmission(state, action: PayloadAction<string>) {
-      return (state = state.filter((item) => item.id !== action.payload));
+      return state.filter((item) => item.id !== action.payload);
     },
     deleteAllRecurringEmissions() {
       return initialState;

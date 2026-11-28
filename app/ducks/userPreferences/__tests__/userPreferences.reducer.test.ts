@@ -102,7 +102,7 @@ describe("userPreferences reducer should", () => {
   it("handle units change", () => {
     const expectedAction = {
       type: userPreferences.actions.toggleUnits.toString(),
-      payload: false
+      payload: false,
     };
 
     expect(userPreferences.reducer(undefined, expectedAction)).toEqual({
@@ -113,5 +113,5 @@ describe("userPreferences reducer should", () => {
       timesStarted: 0,
       useMetricUnits: false,
     });
-  })
+  });
 });
