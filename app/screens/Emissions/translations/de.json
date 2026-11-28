@@ -1,7 +1,7 @@
 {
-	"EMISSIONS_SCREEN_TAB_NAME": "Emissionen",
-	"EMISSIONS_SCREEN_TITLE": "Emissionen",
-	"EMISSIONS_SCREEN_ADD_EMISSION": "Emission hinzufügen",
-	"EMISSIONS_SCREEN_HEADER_OF_BUDGET": "des Budgets",
-	"EMISSIONS_SCREEN_RECURRING_EMISSIONS": "Wiederkehrende Emissionen"
+  "EMISSIONS_SCREEN_TAB_NAME": "Emissionen",
+  "EMISSIONS_SCREEN_TITLE": "Emissionen",
+  "EMISSIONS_SCREEN_ADD_EMISSION": "Emission hinzufügen",
+  "EMISSIONS_SCREEN_HEADER_OF_BUDGET": "des Budgets",
+  "EMISSIONS_SCREEN_RECURRING_EMISSIONS": "Wiederkehrende Emissionen"
 }

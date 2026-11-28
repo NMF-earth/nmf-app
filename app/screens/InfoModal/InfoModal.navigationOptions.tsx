@@ -7,7 +7,6 @@ import { platform, t, ui } from "utils";
 import { Colors, Font } from "style";
 import { navigate } from "navigation";
 
-
 const navigationOptions = ({ navigation, route }): NativeStackNavigationOptions => ({
   title: route.params?.emissionModelType
     ? ui.getTranslationEmissionModelType(route.params.emissionModelType)
