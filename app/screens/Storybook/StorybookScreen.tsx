@@ -1,14 +1,15 @@
 import React, { Suspense } from "react";
-import { ActivityIndicator, View } from "react-native";
+import { ActivityIndicator } from "react-native";
+import { GestureHandlerRootView } from "react-native-gesture-handler";
 
 const StorybookUIRoot = React.lazy(() => import("../../../.rnstorybook"));
 
 const StorybookScreen = (): React.ReactElement => (
-  <View style={{ flex: 1 }}>
+  <GestureHandlerRootView style={{ flex: 1 }}>
     <Suspense fallback={<ActivityIndicator style={{ flex: 1 }} />}>
       <StorybookUIRoot />
     </Suspense>
-  </View>
+  </GestureHandlerRootView>
 );
 
 export default StorybookScreen;
