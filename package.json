@@ -71,6 +71,7 @@
     "react-native": "0.88.1",
     "react-native-collapsible": "1.5.2",
     "react-native-gesture-handler": "~3.3.0",
+    "react-native-get-random-values": "^2.1.0",
     "react-native-globalize": "4.5.1",
     "react-native-keyboard-aware-scroll-view": "0.9.5",
     "react-native-modal-datetime-picker": "14.0.1",
