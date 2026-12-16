@@ -11,6 +11,16 @@ module.exports = () => {
       "expo-asset",
       "expo-font",
       "expo-web-browser",
+      "@react-native-community/datetimepicker",
+      [
+        "@sentry/react-native",
+        {
+          organization: "nmf",
+          project: "nmf-earth",
+        },
+      ],
+      "expo-sharing",
+      "expo-status-bar",
       ["expo-camera",
         {
           "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera",

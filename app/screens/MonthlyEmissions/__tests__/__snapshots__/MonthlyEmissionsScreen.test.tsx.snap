@@ -1,35 +1,11 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<MonthlyEmissions /> render 1`] = `
 <FlatList
   ListHeaderComponent={
-    {
-      "$$typeof": Symbol(react.transitional.element),
-      "key": null,
-      "props": {
-        "children": [
-          {
-            "$$typeof": Symbol(react.transitional.element),
-            "key": null,
-            "props": {
-              "bold": true,
-              "children": "17.98 kgCO2eq",
-              "darkGray": true,
-            },
-            "type": [Function],
-          },
-          {
-            "$$typeof": Symbol(react.transitional.element),
-            "key": null,
-            "props": {
-              "children": "9 % of budget",
-              "green": true,
-              "orange": false,
-            },
-            "type": [Function],
-          },
-        ],
-        "style": {
+    <ForwardRef(View)
+      style={
+        {
           "backgroundColor": "#FFFFFF",
           "borderBottomColor": "#E7F3EB",
           "borderBottomWidth": 2,
@@ -44,13 +20,22 @@ exports[`<MonthlyEmissions /> render 1`] = `
             "width": 0,
           },
           "shadowRadius": 0,
-        },
-      },
-      "type": {
-        "$$typeof": Symbol(react.forward_ref),
-        "render": [Function],
-      },
-    }
+        }
+      }
+    >
+      <Primary
+        bold={true}
+        darkGray={true}
+      >
+        20.08 kgCO2eq
+      </Primary>
+      <Secondary
+        green={true}
+        orange={false}
+      >
+        10 % of budget
+      </Secondary>
+    </ForwardRef(View)>
   }
   contentContainerStyle={
     {
@@ -61,7 +46,7 @@ exports[`<MonthlyEmissions /> render 1`] = `
   data={
     [
       {
-        "co2value": 17.9,
+        "co2value": 20,
         "creationDate": "2020-03-01T12:08:16.623Z",
         "emissionModelType": "beans",
         "emissionType": "food",

@@ -20,7 +20,7 @@ const ListItemSwitch: React.FC<Props> = ({
   showTopLine,
   showBottomLine,
 }) => {
-  const containerStyle: StyleProp<ViewStyle> = [styles.container];
+  const containerStyle: StyleProp<ViewStyle>[] = [styles.container];
   if (showTopLine) {
     containerStyle.push(styles.topLine);
   }

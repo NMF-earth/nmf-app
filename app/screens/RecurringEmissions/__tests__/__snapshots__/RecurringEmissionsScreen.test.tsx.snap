@@ -1,23 +1,11 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<RecurringEmissionsScreen /> render 1`] = `
 <FlatList
   ListHeaderComponent={
-    {
-      "$$typeof": Symbol(react.transitional.element),
-      "key": null,
-      "props": {
-        "children": {
-          "$$typeof": Symbol(react.transitional.element),
-          "key": null,
-          "props": {
-            "bold": true,
-            "children": "NaN kgCO2eq",
-            "darkGray": true,
-          },
-          "type": [Function],
-        },
-        "style": {
+    <ForwardRef(View)
+      style={
+        {
           "backgroundColor": "#FFFFFF",
           "borderBottomColor": "#E7F3EB",
           "borderBottomWidth": 2,
@@ -32,13 +20,16 @@ exports[`<RecurringEmissionsScreen /> render 1`] = `
             "width": 0,
           },
           "shadowRadius": 0,
-        },
-      },
-      "type": {
-        "$$typeof": Symbol(react.forward_ref),
-        "render": [Function],
-      },
-    }
+        }
+      }
+    >
+      <Primary
+        bold={true}
+        darkGray={true}
+      >
+        NaN kgCO2eq
+      </Primary>
+    </ForwardRef(View)>
   }
   contentInsetAdjustmentBehavior="automatic"
   data={200}
